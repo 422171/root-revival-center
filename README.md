@@ -13,6 +13,24 @@ A Flask-powered web application for plant enthusiasts to list, edit, and adopt p
 
 ## Installation
 
+### Option 1: Run on Google Colab (Easiest!)
+
+The fastest way to try out Root Revival Center without any local setup:
+
+1. Open the Colab notebook: [Root_Revival_Center_Colab.ipynb](Root_Revival_Center_Colab.ipynb)
+2. Click "Open in Colab" or upload to [Google Colab](https://colab.research.google.com/)
+3. Run all cells (Runtime → Run all)
+4. Click on the ngrok URL that appears to access the application
+5. Start creating plant listings!
+
+**Benefits of Colab:**
+- No local installation required
+- Works on any device with a browser
+- Great for quick demos and testing
+- Automatically sets up the database and dependencies
+
+### Option 2: Local Installation
+
 1. Clone the repository:
    ```bash
    git clone <repo-url> root-revival-center
